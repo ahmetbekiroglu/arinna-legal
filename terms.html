@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arinna — User Agreement / Kullanıcı Sözleşmesi</title>
+  <meta name="description" content="User Agreement and Terms of Use for Arinna (com.arinna.app).">
+  <style>
+    :root {
+      --bg: #152c49;
+      --surface: #203c5a;
+      --ice: #94d9f8;
+      --gold: #e7bf86;
+      --text: #f5f8fc;
+      --muted: #b6c6d8;
+      --border: rgba(148, 217, 248, 0.16);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      background: radial-gradient(circle at 85% 5%, rgba(148, 217, 248, 0.08), transparent 45%), var(--bg);
+      color: var(--text);
+      font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .container { max-width: 800px; margin: 0 auto; }
+    .header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand svg { width: 48px; height: 48px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); padding: 4px; }
+    .brand h1 { margin: 0; font-size: 1.55rem; color: var(--text); }
+    .pkg { margin: 2px 0 0; font-size: 0.85rem; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+    .tabs {
+      display: inline-flex; background: var(--surface); border: 1px solid var(--border);
+      padding: 4px; border-radius: 999px; gap: 4px;
+    }
+    .tab {
+      border: 0; background: transparent; color: var(--muted); font-weight: 600;
+      font-size: 0.9rem; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+    }
+    .tab[aria-selected="true"] { background: var(--ice); color: var(--bg); }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 28px 24px;
+    }
+    @media (min-width: 640px) { .card { padding: 36px 40px; } }
+    .meta { margin: 0 0 18px; font-size: 0.875rem; color: var(--muted); }
+    h2 { margin: 26px 0 10px; font-size: 1.15rem; color: var(--ice); }
+    h2:first-of-type { margin-top: 8px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(21, 44, 73, 0.8); color: var(--gold);
+      padding: 2px 6px; border-radius: 6px; font-size: 0.88em;
+    }
+    a { color: var(--ice); }
+    .box {
+      margin-top: 16px; padding: 16px 18px; border-radius: 12px;
+      background: rgba(21, 44, 73, 0.65); border: 1px solid var(--border);
+    }
+    .panel[hidden] { display: none; }
+    .footer { text-align: center; margin-top: 24px; font-size: 0.85rem; color: var(--muted); }
+    .footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
+    @media print {
+      body { background: #fff; color: #111; }
+      .tabs { display: none; }
+      .panel[hidden] { display: block; margin-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arinna">
+          <path d="M116 400L256 112L396 400M179 309H333" stroke="#94D9F8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M193 231A70 70 0 0 1 319 231" stroke="#E7BF86" stroke-width="26" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h1>Arinna</h1>
+          <p class="pkg">com.arinna.app · User Agreement</p>
+        </div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Language">
+        <button id="tab-en" class="tab" role="tab" aria-selected="true" aria-controls="panel-en" type="button">English</button>
+        <button id="tab-tr" class="tab" role="tab" aria-selected="false" aria-controls="panel-tr" type="button">Türkçe</button>
+      </div>
+    </header>
+
+    <article class="card">
+      <!-- ENGLISH -->
+      <section id="panel-en" class="panel" role="tabpanel" aria-labelledby="tab-en" lang="en">
+        <p class="meta"><strong>User Agreement &amp; Terms of Use</strong> · Effective Date: December 11, 2026</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By installing or using <strong>Arinna</strong> (<code>com.arinna.app</code>), you agree to this User Agreement and our <a href="privacy.html">Privacy Policy</a>.</p>
+
+        <h2>2. Scope of Service</h2>
+        <p>Arinna is a personal workout, nutrition, and wellness progress tracking application. With your explicit permission, it may read fitness and wellness records from Huawei Health Kit (steps, distance, calories, active hours, workouts, body composition, heart rate, sleep, and historical data) and store them locally in an encrypted database on your device.</p>
+
+        <h2>3. Non-Medical Disclaimer</h2>
+        <p>Arinna is designed strictly for general fitness, nutrition logging, and personal wellness tracking. <strong>It is not a medical device</strong> and does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional before making medical or major dietary/exercise changes.</p>
+
+        <h2>4. User Data &amp; Local Responsibility</h2>
+        <p>Because Arinna stores all data locally in an encrypted SQLCipher database with cloud backup disabled, you are in full control of your records. Uninstalling the app or selecting <em>Erase all data</em> permanently removes all locally stored information.</p>
+
+        <h2>5. Optional Third-Party Integrations</h2>
+        <p>Huawei Health Kit integration is optional and requires your explicit HUAWEI ID authorization, which you may revoke at any time. Optional Gemini AI features require your own API key and explicit per-feature consent.</p>
+
+        <h2>6. Changes &amp; Contact</h2>
+        <p>We may update these terms as the app evolves; updated versions will be published on this page with a revised effective date.</p>
+        <div class="box">
+          <p style="margin:0;">Questions regarding this User Agreement:<br>
+          <strong>Email:</strong> <a href="mailto:bekiroglu1455@gmail.com">bekiroglu1455@gmail.com</a></p>
+        </div>
+      </section>
+
+      <!-- TURKISH -->
+      <section id="panel-tr" class="panel" role="tabpanel" aria-labelledby="tab-tr" lang="tr" hidden>
+        <p class="meta"><strong>Kullanıcı Sözleşmesi ve Kullanım Koşulları</strong> · Yürürlük Tarihi: 11 Aralık 2026</p>
+
+        <h2>1. Kabul</h2>
+        <p><strong>Arinna</strong> (<code>com.arinna.app</code>) uygulamasını kurarak veya kullanarak bu Kullanıcı Sözleşmesini ve <a href="privacy.html">Gizlilik Politikasını</a> kabul etmiş olursunuz.</p>
+
+        <h2>2. Hizmet Kapsamı</h2>
+        <p>Arinna; kişisel antrenman, beslenme ve gelişim takibi sunan bir Android uygulamasıdır. Açık izninizle Huawei Health Kit verilerini (adım, mesafe, kalori, aktif saat, egzersiz, vücut yağı/kilo, nabız, uyku ve geçmiş veriler) yalnızca okuma amaçlı alarak cihazınızda şifreli biçimde saklar.</p>
+
+        <h2>3. Tıbbi Tavsiye Değildir</h2>
+        <p>Arinna yalnızca genel spor, beslenme kaydı ve kişisel takip amacıyla tasarlanmıştır. <strong>Tıbbi cihaz değildir</strong>; teşhis, tedavi veya tıbbi tavsiye sunmaz. Sağlık veya beslenme kararlarınız için her zaman bir sağlık uzmanına danışınız.</p>
+
+        <h2>4. Yerel Veri Sorumluluğu</h2>
+        <p>Tüm veriler cihazınızda şifreli SQLCipher veritabanında bulut yedeklemesi kapalı olarak saklanır. Uygulamayı kaldırmanız veya <em>Tüm verileri sil</em> seçeneğini kullanmanız halinde tüm yerel kayıtlar kalıcı olarak silinir.</p>
+
+        <h2>5. İsteğe Bağlı Entegrasyonlar</h2>
+        <p>Huawei Health Kit senkronizasyonu isteğe bağlıdır ve açık HUAWEI ID onayı gerektirir; izninizi istediğiniz zaman geri alabilirsiniz. İsteğe bağlı Gemini AI özellikleri kendi API anahtarınız ve ayrı onayınızla çalışır.</p>
+
+        <h2>6. Değişiklikler ve İletişim</h2>
+        <p>Bu sözleşme güncellendiğinde yeni sürüm güncel tarihle birlikte bu sayfada yayınlanır.</p>
+        <div class="box">
+          <p style="margin:0;">Sözleşme ile ilgili sorularınız için:<br>
+          <strong>E-posta:</strong> <a href="mailto:bekiroglu1455@gmail.com">bekiroglu1455@gmail.com</a></p>
+        </div>
+      </section>
+    </article>
+
+    <footer class="footer">
+      Arinna (<code>com.arinna.app</code>) ·
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">User Agreement</a>
+    </footer>
+  </main>
+  <script>
+    (function () {
+      const tabs = [
+        { btn: document.getElementById('tab-en'), panel: document.getElementById('panel-en'), lang: 'en' },
+        { btn: document.getElementById('tab-tr'), panel: document.getElementById('panel-tr'), lang: 'tr' }
+      ];
+      function activate(lang) {
+        tabs.forEach(function (t) {
+          const active = t.lang === lang;
+          t.btn.setAttribute('aria-selected', String(active));
+          t.panel.hidden = !active;
+        });
+        document.documentElement.lang = lang;
+      }
+      tabs.forEach(function (t) {
+        t.btn.addEventListener('click', function () { activate(t.lang); });
+      });
+      if (window.location.hash === '#tr') activate('tr');
+    })();
+  </script>
+</body>
+</html>
